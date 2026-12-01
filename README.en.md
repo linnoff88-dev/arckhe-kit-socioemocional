@@ -1,6 +1,6 @@
 # Talk at Home
 
-[![Talk at Home](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/en/)
+[![Talk at Home](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -27,7 +27,7 @@ Fixed rule for Volume 2: never teach retaliation or mockery; safety comes before
 Paste this into Claude Code or Codex:
 
 ```
-Read the github.com/linnoff88-dev/kit-socioemocional repository, especially MAPA.md and the piloto/roteiro.json file.
+Read the github.com/linnoff88-dev/arckhe-kit-socioemocional repository, especially MAPA.md and the piloto/roteiro.json file.
 My child is [AGE] years old and is going through this: [DESCRIBE THE SITUATION IN 2 OR 3 SENTENCES].
 Write a new page in the same format as the kit (Volume 1 for an emotion or unexpected event; Volume 2 for getting along), with the 5 steps, a ready-to-use phrase for the child to say, who can help, and two questions for us to discuss.
 Rules: no retaliation or mockery, language suited to their age, and show me only the text. Do not generate images or change files until I say so.

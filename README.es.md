@@ -1,6 +1,6 @@
 # Charla en Casa
 
-[![Charla en Casa](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/es/)
+[![Charla en Casa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -27,7 +27,7 @@ Regla fija del Volumen 2: nunca enseñar a responder con agresión ni a burlarse
 Pega esto en Claude Code o Codex:
 
 ```
-Lee el repositorio github.com/linnoff88-dev/kit-socioemocional, especialmente el MAPA.md y el archivo piloto/roteiro.json.
+Lee el repositorio github.com/linnoff88-dev/arckhe-kit-socioemocional, especialmente el MAPA.md y el archivo piloto/roteiro.json.
 Mi hijo tiene [EDAD] años y está pasando por esto: [CUENTA LA SITUACIÓN EN 2 O 3 FRASES].
 Escribe una página nueva con el mismo formato del kit (Volumen 1 si se trata de una emoción o un imprevisto; Volumen 2 si se trata de convivencia), con los 5 pasos, una frase que el niño pueda decir, quién puede ayudar y dos preguntas para conversar.
 Reglas: nada de responder con agresión ni de burlarse, usa un lenguaje adecuado para su edad y muéstrame solo el texto. No generes imágenes ni modifiques archivos antes de que te dé el visto bueno.

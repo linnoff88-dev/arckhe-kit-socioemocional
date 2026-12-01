@@ -7,7 +7,7 @@ O texto nunca vai dentro da imagem: a ilustração entra sem letras e o texto ve
 import json, html, os, subprocess, sys
 from pathlib import Path
 
-PASSO_COR = {"Percebo": "#38bdf8", "Paro": "#f87171", "Penso": "#a78bfa",
+PASSO_COR = {"Percebo": "#697B93", "Paro": "#f87171", "Penso": "#a78bfa",
              "Faço": "#34d399", "Peço ajuda": "#fb923c", "Consegui": "#FACC15"}
 
 CSS = """

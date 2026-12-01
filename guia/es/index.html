@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Charla en Casa — situaciones de la infancia para leer junto con tu hijo</title>
@@ -13,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light nav{background:var(--bg)}
@@ -46,7 +47,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1360px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -77,7 +78,7 @@
   .tag{display:inline-block;font:700 .72rem Sora;letter-spacing:.1em;text-transform:uppercase;padding:.2em .6em;border-radius:6px;margin-bottom:.6em}
   .antes .tag{background:rgba(185,28,28,.18);color:#f87171} .depois .tag{background:rgba(22,163,74,.18);color:#4ade80}
   .passo{text-align:center}
-  .passo .n{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;margin:0 auto .6em;font:800 1.2rem Sora;color:#1a1206}
+  .passo .n{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;margin:0 auto .6em;font:800 1.2rem Sora;color:#0a0a14}
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin-bottom:12px;display:block}
   .pags{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
   @media(max-width:900px){.pags{grid-template-columns:1fr 1fr}}
@@ -91,7 +92,7 @@
   .vol{display:flex;gap:10px;align-items:baseline;margin:28px 0 12px}
   .vol h3{font-size:1.2rem}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:22px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.1rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 0}
   .pedido{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;white-space:pre-wrap;font-size:.92rem;line-height:1.6;margin:12px 0}
@@ -121,7 +122,7 @@
     <a class="sec" href="#prova">El piloto</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/kit-socioemocional" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-kit-socioemocional" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -139,7 +140,7 @@
         <a class="btn ghost" href="#comecar">Cómo empezar</a>
       </div>
     </div>
-    <figure class="f2"><img src="../assets/banner-es.jpg" alt="Banner de Charla en Casa: una madre y una niña leen juntas un libro ilustrado"></figure>
+    <figure class="f2"><img src="../assets/../capa/capa.png" alt="Banner de Charla en Casa: una madre y una niña leen juntas un libro ilustrado"></figure>
     <figure class="f1"><img src="../assets/hero.jpg" alt="Página 9 del piloto: Leo nota su enojo, se detiene y respira"></figure>
   </div>
 </header>
@@ -187,9 +188,9 @@
   <span class="chip">Cómo funciona</span>
   <h2>Los mismos 5 pasos en todas las páginas</h2>
   <p class="sub">Como un semáforo que el niño aprende una vez y usa en cualquier cruce.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><img src="../assets/banner-grade-es.jpg" alt="Las partes del kit: lo que cambia en casa, los 5 pasos, los dos volúmenes, el piloto y cómo empezar" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><img src="../assets/../capa/capa.png" alt="Las partes del kit: lo que cambia en casa, los 5 pasos, los dos volúmenes, el piloto y cómo empezar" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g5">
-    <div class="card passo"><div class="n" style="background:#38bdf8">1</div><h3>Me doy cuenta</h3><p>Qué pasó y qué siento. Le pongo nombre a la emoción.</p></div>
+    <div class="card passo"><div class="n" style="background:#697B93">1</div><h3>Me doy cuenta</h3><p>Qué pasó y qué siento. Le pongo nombre a la emoción.</p></div>
     <div class="card passo"><div class="n" style="background:#f87171">2</div><h3>Me detengo</h3><p>Respiro despacio antes de reaccionar. Me alejo un poco si hace falta.</p></div>
     <div class="card passo"><div class="n" style="background:#a78bfa">3</div><h3>Pienso</h3><p>Una opción que empeora las cosas y otra que ayuda.</p></div>
     <div class="card passo"><div class="n" style="background:#34d399">4</div><h3>Actúo</h3><p>Elijo la opción que ayuda y preparo una frase para decir.</p></div>
@@ -252,7 +253,7 @@
     
     <h3>💬 ¿Quieres una página sobre una situación de tu hijo?</h3>
     <p>Si usas Claude Code o Codex, copia el pedido de abajo. La IA lee el kit, escribe una página nueva con el mismo formato y te muestra el texto antes de crear imágenes.</p>
-    <div class="pedido" id="pedido">Lee el repositorio github.com/linnoff88-dev/kit-socioemocional, en especial MAPA.md y el archivo piloto/roteiro.json.
+    <div class="pedido" id="pedido">Lee el repositorio github.com/linnoff88-dev/arckhe-kit-socioemocional, en especial MAPA.md y el archivo piloto/roteiro.json.
 Mi hijo tiene [EDAD] años y está pasando por esto: [CUENTA LA SITUACIÓN EN 2 O 3 FRASES].
 Escribe una página nueva con el mismo formato del kit (Volumen 1 si se trata de una emoción o un imprevisto; Volumen 2 si se trata de convivencia), con los 5 pasos, una frase que el niño pueda decir, quién puede ayudar y dos preguntas para conversar.
 Reglas: nada de devolver la agresión ni burlas, lenguaje adecuado para su edad y muéstrame solo el texto. No generes imágenes ni cambies archivos antes de que te dé el sí.</div>
@@ -323,7 +324,7 @@ Reglas: nada de devolver la agresión ni burlas, lenguaje adecuado para su edad 
   <div class="wrap">
     <div class="pill">Historias Sociales</div><div class="pill">PT · EN · ES</div><div class="pill">Gratis</div>
     <p style="margin-top:18px">Charla en Casa · piloto abierto, nombre provisional ·
-      <a href="https://github.com/linnoff88-dev/kit-socioemocional">linnoff88-dev/kit-socioemocional</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-kit-socioemocional">linnoff88-dev/kit-socioemocional</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

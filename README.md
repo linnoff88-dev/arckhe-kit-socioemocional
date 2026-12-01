@@ -1,6 +1,6 @@
 # Conversa em Casa
 
-[![Conversa em Casa](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/)
+[![Conversa em Casa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -27,7 +27,7 @@ Regra fixa do Volume 2: nunca ensinar revide nem deboche; segurança vem antes d
 Cole no Claude Code ou no Codex:
 
 ```
-Leia o repositório github.com/linnoff88-dev/kit-socioemocional, em especial o MAPA.md e o arquivo piloto/roteiro.json.
+Leia o repositório github.com/linnoff88-dev/arckhe-kit-socioemocional, em especial o MAPA.md e o arquivo piloto/roteiro.json.
 Meu filho tem [IDADE] anos e está passando por isto: [CONTE A SITUAÇÃO EM 2 OU 3 FRASES].
 Escreva uma página nova no mesmo formato do kit (Volume 1 se for emoção ou imprevisto; Volume 2 se for convivência), com os 5 passos, uma frase pronta para a criança dizer, quem pode ajudar e duas perguntas para conversarmos.
 Regras: nada de revide ou deboche, linguagem para a idade dele, e me mostre só o texto. Não gere imagens nem altere arquivos antes do meu sim.
