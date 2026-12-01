@@ -14,7 +14,7 @@ Regras:
 - Caminhos de imagem e arquivo: "assets/" vira "../assets/". "assets/banner.jpg" vira "../assets/banner-$2.jpg" e "assets/banner-grade.jpg" vira "../assets/banner-grade-$2.jpg".
 - O seletor de idioma <span class="lang">...</span> vira exatamente: $4
 - O PDF e as imagens das páginas do piloto continuam em português: acrescente "$5" ao texto do link de download do PDF e à primeira frase da seção #prova.
-- O link do README técnico continua https://github.com/linnoff88-dev/kit-socioemocional#instalação-técnica; troque o texto do link e aponte para README.$2.md: https://github.com/linnoff88-dev/kit-socioemocional/blob/main/README.$2.md#technical-setup (en) ou #instalación-técnica (es) conforme o idioma.
+- O link do README técnico continua https://github.com/linnoff88-dev/kit-socioemocional#instalação-técnica; troque o texto do link e aponte para README.$2.md: https://github.com/linnoff88-dev/arckhe-kit-socioemocional/blob/main/README.$2.md#technical-setup (en) ou #instalación-técnica (es) conforme o idioma.
 - Links externos que são só em inglês: em inglês tire "(em inglês)"; em espanhol diga "(en inglés)". Links de documentos brasileiros (MEC, MPRJ) recebem "$5".
 - O pedido dentro de <div class="pedido"> também é traduzido (a IA vai receber nesse idioma), mantendo o repositório e os nomes de arquivo.
 - "Lei 13.185/2015" fica, com uma explicação curta de que é a lei brasileira contra o bullying.

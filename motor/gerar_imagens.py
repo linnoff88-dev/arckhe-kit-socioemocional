@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.expanduser('~/projetos/imagens-agnes'))
 from gerar import gerar
 
-BASE = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.expanduser('~/projetos/kit-socioemocional/piloto')
+BASE = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.expanduser('~/projetos/arckhe-kit-socioemocional/piloto')
 SO = sys.argv[2].split(',') if len(sys.argv) > 2 else None  # só estas páginas
 R = json.load(open(f'{BASE}/roteiro.json'))
 P = R['personagens']

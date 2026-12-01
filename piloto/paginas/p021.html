@@ -39,6 +39,34 @@ h1 .mk { background: linear-gradient(transparent 58%, #FACC15 58%) }
 .ajuda { display: grid; grid-template-rows: minmax(0, 1fr); grid-template-columns: 1fr 62mm; gap: 4mm; align-items: stretch; margin-bottom: 2mm }
 .d2 .q img, .d2 .cena img, .d2 .ajuda img { object-fit: contain; background: #fff }
 .valor { text-align: center; font: 800 13pt Sora; padding: 3mm; border-radius: 4mm; background: #FEF9C3; border: 1px solid #EAB308 }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style><body><section class='pg '><div class='top'><div><div class='selo'><b>Conversa em Casa</b> · Vol. 1 · O que eu sinto · Cap. 3 — Volto para a calma</div>
 <h1><span class='mk'>Problema pequeno ou problema grande?</span></h1><div class='idade'>Para ler junto · 5 a 10 anos</div></div>
 <div class='num'>21</div></div><div class='grade'><div class='q'><img src='../jpg/p021-q1.jpg'><div class='leg'>
