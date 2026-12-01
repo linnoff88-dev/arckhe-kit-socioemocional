@@ -1,6 +1,6 @@
 # Conversa em Casa
 
-[![Conversa em Casa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/)
+[![Conversa em Casa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
