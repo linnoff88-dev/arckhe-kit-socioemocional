@@ -1,6 +1,6 @@
 # Charla en Casa
 
-[![Charla en Casa](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/es/)
+[![Charla en Casa](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/)](https://linnoff88-dev.github.io/arckhe-kit-socioemocional/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
